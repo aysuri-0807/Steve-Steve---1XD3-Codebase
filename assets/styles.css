@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, system-ui, -apple-system, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 20px 30px 20px;
+  background: gray;
+  color: white;
+  margin-bottom: 10px;
+
+  a {
+    text-decoration: none;
+  }
+
+   /* unvisited link */
+  a:link {
+    color: white;
+  }
+
+  /* visited link */
+  a:visited {
+    color: white;
+  }
+
+  /* mouse over link */
+  a:hover {
+    color: #a1a1a1;
+  }
+
+  /* selected link */
+  a:active {
+    color: blue;
+  } 
+}
+
+#nav-left {
+  gap: 20px;
+  display: flex;
+align-items: center;
+
+}
+
+#nav-right {
+gap: 20px;
+ display: flex;
+align-items: center;
+}
+
+#logo {
+  height: 40px;
+}
